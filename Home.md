@@ -5,3 +5,4 @@ zerochecker is a multi-tool for analyzing audio files. zerochecker currently fea
 [1. zerochecker](https://github.com/acendan/zerochecker/wiki/1.-zerochecker)
 
 [2. mono compatibility checker](https://github.com/acendan/zerochecker/wiki/2.-mono-compatibility-checker)
+> ...allows you to determine whether your quad files are really just four mono files standing on eachothers' shoulders in a trench coat.
