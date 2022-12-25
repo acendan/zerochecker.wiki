@@ -3,3 +3,5 @@ zerochecker is a multi-tool for analyzing audio files. zerochecker currently fea
 
 ## Analysis Modes
 [1. zerochecker](https://github.com/acendan/zerochecker/wiki/1.-zerochecker)
+
+[2. mono compatibility checker](https://github.com/acendan/zerochecker/wiki/2.-mono-compatibility-checker)
