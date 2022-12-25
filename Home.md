@@ -1,5 +1,5 @@
 ## Welcome to the wiki!
-zerochecker is a multi-tool for analyzing audio files. zerochecker currently features two different **analysis modes**, so refer to the respective pages in the wiki for a thorough breakdown of what they are, why you might want to use them, and of course, how to utilize the information they provide in a practical manner. 
+zerochecker is a multi-tool for analyzing audio files. zerochecker currently features two different **analysis modes**, so refer to their respective pages in the wiki (linked below) for a thorough breakdown of what they are, why you might want to use them, and of course, how to utilize the information they provide in a practical manner. 
 
 ## Analysis Modes
 [1. zerochecker](https://github.com/acendan/zerochecker/wiki/1.-zerochecker)
