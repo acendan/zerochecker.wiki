@@ -33,8 +33,8 @@ Long options like '--min' should have an equals sign instead. Refer to **Usage**
 -v|--version            # Prints the current version number
 
 # Analysis Modes
-# zerochecker default mode, no optional arguments required.
--m|--mono <0.9>         # Mono compatibility checker. Similarity threshold (0.0 - 1.0), where 1.0 is identical across all channels.
+# 1. zerochecker default mode, no optional arguments required.
+-m|--mono <0.9>         # 2. Mono compatibility checker. Similarity threshold (0.0 - 1.0), where 1.0 is identical across all channels.
 
 # Options available in ALL analysis modes (zerochecker & mono compatibiliity checker)
 -c|--csv <output.csv>   # Output results to specified .csv filepath
