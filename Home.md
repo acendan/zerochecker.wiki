@@ -1,5 +1,5 @@
 ## Installation
-
+To install zerochecker, simply download the latest available version for your operating system from [the Releases page](https://github.com/acendan/zerochecker/releases)! Alternatively, you can go to the Builds folder and download the most recently uploaded version, though this may be more unstable/bleeding edge/work in progress. 
 
 ## Usage
 In the examples below, it is assumed that `.\zerochecker.exe` refers to the relative directory where you downloaded **zerochecker**.
