@@ -10,5 +10,3 @@ zerochecker is a multi-tool for analyzing audio files. zerochecker currently fea
 
 ## Installation & Usage
 Please refer to [the README page](https://github.com/acendan/zerochecker/blob/master/README.md) for the most up-to-date instructions on installation and general usage of zerochecker!
-
-![zerochecker](https://user-images.githubusercontent.com/65690085/186048220-d843ab0d-1e44-40d7-bb7c-a56042da7129.png)
