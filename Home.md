@@ -1,7 +1,7 @@
 Welcome to the wiki! This is the go-to hub for information on how to install and use **zerochecker**.
 
 ## Installation
-To install **zerochecker**, simply download the latest available version for your operating system from [the official Releases page](https://github.com/acendan/zerochecker/releases)! Alternatively, you can go to [the source code's Builds folder](https://github.com/acendan/zerochecker/tree/master/Builds) and download the most recently uploaded version, though it may be more bleeding-edge/work in progress. 
+To install **zerochecker**, simply download the latest available version for your operating system from [the stable Releases page](https://github.com/acendan/zerochecker/releases)! Alternatively, you can go to [the source code's Builds folder](https://github.com/acendan/zerochecker/tree/master/Builds) and download the most recently uploaded version, though it may be more bleeding-edge/work in progress. 
 
 ## Usage
 **zerochecker** is a command-line utility. On Windows, you will need to run **zerochecker** from a Command Prompt or [Windows Terminal](https://apps.microsoft.com/store/detail/windows-terminal/9N0DX20HK701). On Mac, you'll need to use Terminal. On Linux... you probably know how to open bash, zsh, fish, etc.
