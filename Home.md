@@ -1,5 +1,7 @@
+Welcome to the wiki! This will serve as the most up-to-date hub for information on how to install and use **zerochecker**.
+
 ## Installation
-To install zerochecker, simply download the latest available version for your operating system from [the Releases page](https://github.com/acendan/zerochecker/releases)! Alternatively, you can go to [the Builds folder](https://github.com/acendan/zerochecker/tree/master/Builds) and download the most recently uploaded version, though it may be more bleeding-edge/work in progress. 
+To install **zerochecker**, simply download the latest available version for your operating system from [the Releases page](https://github.com/acendan/zerochecker/releases)! Alternatively, you can go to [the Builds folder](https://github.com/acendan/zerochecker/tree/master/Builds) and download the most recently uploaded version, though it may be more bleeding-edge/work in progress. 
 
 ## Usage
 In the examples below, it is assumed that `.\zerochecker.exe` refers to the relative directory where you downloaded **zerochecker**.
@@ -45,7 +47,7 @@ Long options like '--min' should have an equals sign instead. Refer to **Usage**
 ```
  
 ## Analysis Modes
-zerochecker currently features two different **analysis modes**, so refer to their respective pages in the wiki (linked below) for a thorough breakdown of what they are, why you might want to use them, and of course, how to utilize the information they provide in a practical manner:
+**zerochecker** currently features two different **analysis modes**, so refer to their respective pages in the wiki (linked below) for a thorough breakdown of what they are, why you might want to use them, and of course, how to utilize the information they provide in a practical manner:
 
 1. [zerochecker](https://github.com/acendan/zerochecker/wiki/1.-zerochecker)
 > _...allows you to locate the first and last non-zero samples in audio files. This can be used to identify leading/trailing silence or discrepencies across assets that should be tightly synchronized._
