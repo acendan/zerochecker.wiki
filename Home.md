@@ -24,7 +24,7 @@ In the examples below, it is assumed that `.\zerochecker.exe` refers to the rela
 .\zerochecker.exe --min=0.1 --consec=5 'C:\folder\weird_file.flac'
 ```
 
-In general, I strongly recommend outputting results to a .csv file with the [-c|--csv] option! Especially when working with a large number of files.
+**Pro tip:** When working with a large number of files, I strongly recommend outputting results to a .csv file with the [-c|--csv] option!
 
 ## Options
 Short options like '-m' should have a space, followed by the desired value.
