@@ -11,16 +11,16 @@ In the examples below, it is assumed that `.\zerochecker.exe` refers to the rela
 ```posh
 .\zerochecker.exe [options] <files> <folders>
 
-# Run zerochecker with default analysis mode (no optional parameters). Scan two different files.
+# Run zerochecker, default analysis mode. No optional parameters required. Scan two different files.
 .\zerochecker.exe 'C:\folder\cool_file.wav' 'C:\folder\weird_file.flac'
 
-# Run with mono compatibility checker mode. Scans all audio files in subfolder (recursively).
+# Run monochecker, mono compatibility mode [-m]. Scans all audio files in subfolder (recursively).
 .\zerochecker.exe -m 'C:\folder\subfolder\'
 
-# Run with default analysis mode, outputting results to a .csv file. Scan one file.
-.\zerochecker.exe -c 'C:\folder\output_log.csv' 'C:\folder\cool_file.wav'
+# Run zerochecker, outputting results to a .csv file.
+.\zerochecker.exe -c 'C:\folder\output_log.csv' 'C:\folder\subfolder\'
 
-# Run with default analysis mode and various optional parameters set.
+# Run zerochecker, various optional parameters set.
 .\zerochecker.exe --min=0.1 --consec=5 'C:\folder\weird_file.flac'
 ```
 
